@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Intuit Risk Management (Intuit Enterprise Fraud, Compliance & Credit Risk)](https://intuit.com)**  
-
-  AI-driven payment fraud prevention, merchant underwriting, and cash-flow credit risk scoring embedded across QuickBooks, TurboTax, and Intuit payment rails.
-
-
-
-- **[Moody's Analytics (RiskConfidence, CreditLens & ImpairmentStudio)](https://moodys.com)**  
-
-  Global benchmark suite for credit risk modeling, IFRS 9 / CECL expected credit loss calculations, Basel III/IV capital adequacy, and KYC/AML entity intelligence.
-
-
-
-- **[SAS Risk Management (with Kamakura Risk Manager)](https://sas.com)**  
-
-  Enterprise risk analytics platform uniting Asset-Liability Management (ALM), credit stress testing, market risk Value-at-Risk (VaR), and regulatory capital governance.
-
-
-
-- **[Kamakura Risk Manager (by SAS)](https://sas.com)**  
-
-  Integrated enterprise risk system covering credit risk, market risk, liquidity risk, transfer pricing, and multi-currency balance-sheet simulation for financial institutions.
-
-
-
-- **[AxiomSL (Nasdaq Regulatory Reporting & ControllerView)](https://nasdaq.com)**  
-
-  Industry-standard regulatory reporting and risk data aggregation platform automating Basel, COREP/FINREP, CCAR, SEC, and central-bank statutory disclosures across 50+ jurisdictions.
-
-
-
-- **[MetricStream](https://metricstream.com)**  
-
-  Enterprise Governance, Risk, and Compliance (GRC) platform delivering operational risk management, quantitative cyber/financial risk modeling, internal audit, and regulatory compliance.
-
-
-
-- **[LogicManager](https://logicmanager.com)**  
-
-  Enterprise Risk Management (ERM) software connecting financial controls, vendor/third-party risk, incident management, and board-level risk taxonomy reporting.
-
-
-
-- **[Resolver (by Kroll)](https://resolver.com)**  
-
-  Risk intelligence, financial crime investigation, internal audit, and enterprise risk register platform designed for banking, insurance, and corporate security teams.
-
-
-
-- **[Riskonnect](https://riskonnect.com)**  
-
-  Integrated Risk Management (IRM) software uniting enterprise risk registers, treasury/insurable risk, business continuity planning, and third-party vendor risk.
-
-
-
-- **[Quantexa](https://quantexa.com)**  
-
-  Decision Intelligence platform using Contextual Entity Resolution and graph analytics to detect complex AML money-laundering networks, fraud rings, and credit concentration risk.
+| Platform | Description | Company Size (Revenue / Valuation) | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Intuit Risk Management](https://intuit.com)** | AI-driven payment fraud prevention, merchant underwriting, and cash-flow credit risk scoring embedded across QuickBooks, TurboTax, and Intuit payment rails. | **~$21.45B** FY26 revenue (~$75B market cap) | Starts at **$2,210/year** (QuickBooks Enterprise Gold tier); Platinum starts at $2,717/year | **30-day free trial** (full company data in local/hosted environment, no credit card required); no free-forever tier |
+| **[AxiomSL (Nasdaq ControllerView)](https://nasdaq.com)** | Industry-standard regulatory reporting and risk data aggregation platform automating Basel, COREP/FINREP, CCAR, SEC, and central-bank statutory disclosures across 50+ jurisdictions. | **~$9.15B** TTM revenue (~$62B–$63B market cap, Nasdaq, Inc.) | Enterprise licensing based on regulatory frameworks & data volume (typically **$100,000+/year** for institutional deployments) | **0-day public trial** (no free-forever tier or self-serve sandbox; guided enterprise demo only) |
+| **[Moody's Analytics (CreditLens / RiskConfidence)](https://moodys.com)** | Global benchmark suite for credit risk modeling, IFRS 9 / CECL expected credit loss calculations, Basel III/IV capital adequacy, and KYC/AML entity intelligence. | **~$7.72B** FY25 revenue (~$80B market cap, Moody's Corp.) | Institutional licensing based on asset/user scale (typically **$50,000+/year** for enterprise modules) | **0-day public trial** (no free-forever tier; tailored live demos and structured POC pilots for qualified institutions) |
+| **[SAS Risk Management](https://sas.com)** | Enterprise risk analytics platform uniting Asset-Liability Management (ALM), credit stress testing, market risk Value-at-Risk (VaR), and regulatory capital governance. | **~$3.0B–$3.2B** annual revenue (private, SAS Institute) | Indexed to Processed Assets (USD billions) with 1-year minimum commitment (typically **$50,000+/year**) | **14-day free trial** on SAS Viya platform (7-day trial on SAS Learning Subscriptions; Risk Modeling by invite only) |
+| **[Kamakura Risk Manager (by SAS)](https://sas.com)** | Integrated enterprise risk system covering credit risk, market risk, liquidity risk, transfer pricing, and multi-currency balance-sheet simulation for financial institutions. | **~$3.0B–$3.2B** annual revenue (private, SAS Institute) | Indexed to Processed Assets (USD billions) with 1-year minimum commitment (typically **$50,000+/year**) | **14-day free trial** on SAS Viya platform (no free-forever tier; institutional evaluation by invite only) |
+| **[Quantexa](https://quantexa.com)** | Decision Intelligence platform using Contextual Entity Resolution and graph analytics to detect complex AML money-laundering networks, fraud rings, and credit concentration risk. | **~$160M–$178M** ARR (**$2.6B** valuation) | Starts at **£26,250/year** (~$33,000/year) for baseline G-Cloud configurations; enterprise rollouts scale to $1M+ | **0-day public trial** (no free-forever tier or self-serve sandbox; custom sales-led demo only) |
+| **[MetricStream](https://metricstream.com)** | Enterprise Governance, Risk, and Compliance (GRC) platform delivering operational risk management, quantitative cyber/financial risk modeling, internal audit, and regulatory compliance. | **~$137M+** est. ARR (private) | Starts at **$75,000/year** for baseline deployments ($250K–$500K/year mid-market; $2,000–$8,000/user/module) | **0-day public trial** (no free-forever tier; custom software demo and sales engineering consultation only) |
+| **[Riskonnect](https://riskonnect.com)** | Integrated Risk Management (IRM) software uniting enterprise risk registers, treasury/insurable risk, business continuity planning, and third-party vendor risk. | **~$100M–$160M** est. revenue (~$300M+ est. valuation) | Starts at **£19,200/year** (~$24,000/year) for basic IRM bundles / **$30,000/year** standalone; ~$283,000+/year full enterprise | **0-day public trial** (no free-forever tier; personalized quote and live product demo only) |
+| **[Resolver (by Kroll)](https://resolver.com)** | Risk intelligence, financial crime investigation, internal audit, and enterprise risk register platform designed for banking, insurance, and corporate security teams. | **~$1B+** parent revenue (Kroll; Resolver private) | Starts at **$10,000/year** (minimal setup) to **$35,000/year** (core modules); $75K–$200K+/year enterprise | **0-day public trial** (no free-forever tier; guided scoping consultation and custom demo only) |
+| **[LogicManager](https://logicmanager.com)** | Enterprise Risk Management (ERM) software connecting financial controls, vendor/third-party risk, incident management, and board-level risk taxonomy reporting. | **~$6.3M–$7.7M** est. ARR (bootstrapped, private) | Starts at **$6,000–$10,000/year** (Essentials, unlimited users); **$30,000/year** (Pro); $150,000+/year (Enterprise) | **0-day public trial** (no free-forever tier; guided live product demo with conditional satisfaction guarantee) |
 
 
 
